@@ -1,1 +1,3 @@
-# Netflix Movies and TV Shoes Data Anylsis using SQL
+# Netflix Movies and TV Shoes Data Anaylsis using SQL
+
+![Netflix Logo]()
